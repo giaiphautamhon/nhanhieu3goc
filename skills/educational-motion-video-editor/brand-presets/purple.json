@@ -1,0 +1,15 @@
+{
+  "name": "purple",
+  "colors": [
+    "#32174D",
+    "#8050B5",
+    "#F0E7FA",
+    "#FFFFFF"
+  ],
+  "font": "Roboto",
+  "accent_font": "Lora",
+  "style": "giáo dục, chuyên nghiệp, tím thanh lịch",
+  "logo": null,
+  "caption_case": "sentence",
+  "max_caption_lines": 2
+}

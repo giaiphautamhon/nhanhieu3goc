@@ -1,0 +1,15 @@
+{
+  "name": "giai-phau-tam-hon",
+  "colors": [
+    "#50382E",
+    "#9A6B50",
+    "#C5A18A",
+    "#EEE3D6"
+  ],
+  "font": "Roboto",
+  "accent_font": "Lora",
+  "style": "ấm, tĩnh, giảm chuyển động",
+  "logo": null,
+  "caption_case": "sentence",
+  "max_caption_lines": 2
+}

@@ -1,0 +1,15 @@
+{
+  "name": "neutral",
+  "colors": [
+    "#50382E",
+    "#B99A52",
+    "#F4E9D8",
+    "#FFFFFF"
+  ],
+  "font": "Roboto",
+  "accent_font": "Lora",
+  "style": "giáo dục, chuyên nghiệp, nâu vàng kim sang trọng",
+  "logo": null,
+  "caption_case": "sentence",
+  "max_caption_lines": 2
+}

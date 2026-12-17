@@ -1,0 +1,3 @@
+Dùng skill Educational Motion Video Editor V7. Đọc SKILL.md và các tài liệu dẫn chiếu. Tự kiểm tra công cụ, phân tích video, transcript có timestamp, lập EDL thống nhất A/V, storyboard theo ngữ nghĩa, chọn preset thương hiệu, dựng và kiểm định MP4 thực tế. Không yêu cầu tôi điền brief nếu có thể tự suy ra. Không bàn giao FINAL khi chưa kiểm nghe/xem đầy đủ ở 1x hoặc còn lỗi đồng bộ. Xuất MP4, SRT, transcript, beat map và QA report. Nếu thiếu công cụ, báo rõ phần chưa thực hiện, không giả vờ hoàn thành.
+
+Nếu không có chỉ định nhận diện, chọn neutral (nâu vàng kim). Chỉ chọn purple hoặc preset thương hiệu riêng khi được yêu cầu hoặc đã xác định rõ thương hiệu.

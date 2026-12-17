@@ -1,0 +1,18 @@
+{
+  "source_duration": 10,
+  "mode": "optimized",
+  "keep": [
+    {
+      "start": 0,
+      "end": 10
+    }
+  ],
+  "beats": [
+    {
+      "start": 0,
+      "end": 10,
+      "layout": "talking-head",
+      "reason": "example only"
+    }
+  ]
+}

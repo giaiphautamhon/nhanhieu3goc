@@ -1,0 +1,42 @@
+{
+  "duration": 4,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 4,
+      "narration": "Bạn biết mình cần làm gì.",
+      "purpose": "establish conflict",
+      "action": "turn page, write, hesitate",
+      "emotion": "focused to uncertain",
+      "camera": "medium to close",
+      "continuity": "character A, desk",
+      "intentional_hold": false
+    }
+  ],
+  "gates": {
+    "G0": {
+      "status": "NOT CHECKED",
+      "evidence": ""
+    },
+    "G1": {
+      "status": "NOT CHECKED",
+      "evidence": ""
+    },
+    "G2": {
+      "status": "NOT CHECKED",
+      "evidence": ""
+    },
+    "G3": {
+      "status": "NOT CHECKED",
+      "evidence": ""
+    },
+    "G4": {
+      "status": "NOT CHECKED",
+      "evidence": ""
+    },
+    "G5": {
+      "status": "NOT CHECKED",
+      "evidence": ""
+    }
+  }
+}

@@ -1,0 +1,2 @@
+# V2.0 — Hướng dẫn nhanh
+Giải nén hoặc nạp ZIP vào môi trường hỗ trợ skill. Gửi nội dung chữ và gọi skill. AI tự viết lời kể, tạo giọng, dựng thử, kiểm tra rồi mới sản xuất toàn bộ. Không cần tự thu âm. Cần engine tạo hoạt hình và TTS có quyền truy cập; ZIP không chứa engine. Nếu thiếu công cụ, AI phải báo BLOCKED, không dựng giả. Bản thử chưa qua kiểm định không phải FINAL. V2.0 thay V1.1, không ảnh hưởng skill talking-head V7.2.

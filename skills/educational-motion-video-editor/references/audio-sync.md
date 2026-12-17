@@ -1,0 +1,5 @@
+# Audio và đồng bộ
+Một EDL cho cả hình và tiếng; không silence removal độc lập. Không đổi tốc độ một stream. Xử lý offset nguồn trước cắt; không ép FPS bằng cách đổi tốc độ. Nếu nguồn lệch sẵn, đo và sửa có căn cứ, ghi offset. B-roll chỉ thay hình, dialogue liên tục.
+Caption: map word timestamps qua EDL, ngắt theo cụm nghĩa; không bỏ từ nghe được, không thêm lời. Kiểm cue không overlap, không zero-length, không vượt video. SRT plain text khớp bản burn-in về lời và thời gian.
+Mix: lời thoại rõ, giữ giọng tự nhiên; target tham khảo -16 LUFS integrated, true peak <= -1 dBTP, không ép nếu gây méo. SFX ngắn tại điểm rơi, nhỏ hơn thoại; nhạc mặc định không thêm, nếu dùng thì ducking và có quyền sử dụng. Đo file encode bằng ebur128/true peak, nghe thực tế; đo không thay thế nghe.
+QA sync: kiểm đầu, giữa, cuối và hai phía mọi cut, các âm môi p/b/m; mục tiêu không lệch thấy được, nếu đo được ưu tiên <=1 frame. Không suy ra sync chỉ từ duration bằng nhau. Nếu không nghe/xem được toàn bộ ở 1x, PREVIEW. Không dùng thủ thuật kéo dài audio để che lỗi drift.

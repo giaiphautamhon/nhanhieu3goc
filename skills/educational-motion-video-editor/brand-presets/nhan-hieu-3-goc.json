@@ -1,0 +1,15 @@
+{
+  "name": "nhan-hieu-3-goc",
+  "colors": [
+    "#111111",
+    "#B99A52",
+    "#D9B765",
+    "#FFFFFF"
+  ],
+  "font": "Roboto",
+  "accent_font": "Lora",
+  "style": "sang trọng, cấu trúc kiến thức",
+  "logo": null,
+  "caption_case": "sentence",
+  "max_caption_lines": 2
+}
